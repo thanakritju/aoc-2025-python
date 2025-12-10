@@ -1,5 +1,9 @@
 import sys
 
-for line in sys.stdin:
-    line = line.strip()
-    print(line)
+
+def helper(num):
+    return 0
+
+
+if __name__ == "__main__":
+    lines = [line.strip() for line in sys.stdin]
